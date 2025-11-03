@@ -1,0 +1,63 @@
+body {
+  background-image: url(Images/altinay-dinc-LluELtL5mK4-unsplash.jpg);
+  background-size: cover;
+  color: orange;
+  font-family: 'Roboto', sans-serif;
+  text-align: center;
+  padding: 20px;
+
+h1 {
+  font-family: 'Nosifer', cursive;
+  color: #ff6600;
+  text-shadow: 0 0 15px #ff3300;
+  letter-spacing: 3px;
+  border: solid;
+  border-radius: 100px;
+  background-color: rgba(0, 0, 0, 0.3);
+  border-color: rgba(0, 0, 0, 0.3)
+}
+h1:hover{
+    color: darkred;
+}
+.poster {
+  border: 4px solid orange;
+  padding: 20px;
+  margin: 40px auto;
+  width: 60%;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  box-shadow: 0 0 20px orange;
+}
+.poster2{
+  border: 4px solid orange;
+  padding: 20px;
+  margin: 40px auto;
+  width: 60%;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  box-shadow: 0 0 20px orange;
+}
+footer {
+  margin-top: 50px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+img{
+    width: 350px;
+    height: auto;
+    border: solid 4px orange;
+    border-radius: 15px;
+}
+img:hover{
+    scale: 1.1;
+}
+
+#container{
+    display: flex;
+}
+
+#heading{
+    font-size: 30px;
+    font-family: 'sans-serif';
+}
